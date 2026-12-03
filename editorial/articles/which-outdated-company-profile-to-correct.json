@@ -1,0 +1,23 @@
+{
+  "slug": "which-outdated-company-profile-to-correct",
+  "topic": "ai",
+  "published": "2026-12-03",
+  "modified": "2026-12-03",
+  "title": "AI Describes Your Old Business. Which Profile Do You Fix?",
+  "desc": "Trace an outdated company description to its source. Use a worked example to choose which profile to correct, who to contact and what to recheck.",
+  "eyebrow": "AI visibility audit",
+  "h1": "Which outdated company profile should you correct first?",
+  "lede": "A prospect tells you an AI assistant described a service you stopped offering two years ago. Your homepage already has the right wording. Before you rewrite it again, save the answer and open its source links. The first correction to pursue is a page you can show is wrong today, that a buyer could reasonably rely on, and that someone can edit.",
+  "facts": [
+    [
+      "Best for",
+      "Service firms"
+    ],
+    [
+      "Worked example",
+      "Three profiles"
+    ]
+  ],
+  "body": "<h2>Follow the specific claim</h2>\n<p>In <a href=\"/resources/why-ai-recommends-your-competitors/\">research published by Riseklix</a> and updated 16 November 2026, all four assistants recognised one agency when asked about it by name. Three described its earlier business. Old directory entries and podcast biographies still carried that description. In a separate check, the agency appeared in none of 24 answers to questions that described a buyer’s need without naming the agency. Correcting an old description and earning a place on a shortlist are two different jobs. The published findings do not show what changed after an edit.</p>\n<h2>Choose between three plausible corrections</h2>\n<p>Imagine a recruitment firm that now accepts permanent payroll searches and has closed its temporary staffing desk. An assistant tells a buyer it supplies temporary cover. Its answer links to a trade association directory and a three-year-old interview. A search also turns up the founder’s current conference biography. Here is how the team could triage them.</p>\n<p>Trade directory. The listing says “temporary payroll cover,” uses the present tense and gives buyers an enquiry button. The assistant linked to it beside the disputed claim. This is the first correction. Save the listing and ask the directory owner to update the service field.</p>\n<p>Interview. The founder accurately described the business as it operated on the interview date. Leave that account intact. If the page also carries an undated speaker bio presented as current, ask the publisher to update that bio specifically.</p>\n<p>Conference biography. The bio describes permanent searches accurately. Keep the URL as a reference for the directory editor. Its existence alone tells you little about which source shaped a particular answer.</p>\n<h2>Make the correction easy to verify</h2>\n<p>A short note is enough. “Your member listing for [firm] still offers temporary payroll cover. That desk closed in [month and year]. Could you change the service field to ‘permanent payroll recruitment’? Our current service description is at [URL].” Give the editor wording the firm can substantiate. Record the listing URL, the old wording and the date the correction appears.</p>\n<p>Save the original buyer question as well. After the listing changes, repeat that question under comparable conditions. Record whether the answer still makes the claim and which source links appear. An answer can change between runs, and a displayed link alone does not establish how the model formed its answer. The <a href=\"/resources/ai-visibility-for-recruitment-firms/\">recruitment case</a> shows why checking the particular mandate matters.</p>\n<h2>Decide what the recheck means</h2>\n<p>If the directory has changed but the assistant still repeats the old claim, open the links in the new answer. A second outdated listing gives you a specific next edit. If the answer supplies no link, record the source as unknown. If the answer gets the service right but still leaves the firm off a shortlist, close the factual correction and investigate that buying situation separately. Otherwise a simple directory edit can turn into weeks of work against a target it could never establish.</p>\n<h2>Next step</h2>\n<p>Take one wrong sentence from an answer about your firm. Find the first current public listing that repeats it and send its owner one verifiable correction.</p>",
+  "faq": []
+}

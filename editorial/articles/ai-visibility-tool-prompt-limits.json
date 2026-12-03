@@ -1,0 +1,23 @@
+{
+  "slug": "ai-visibility-tool-prompt-limits",
+  "topic": "buy",
+  "published": "2026-12-03",
+  "modified": "2026-12-03",
+  "title": "AI Visibility Tool Pricing: What Do 50 Prompts Buy?",
+  "desc": "Compare 50 prompt slots with 352 recorded answers. See which models, reruns and exports to ask for before you sign an AI visibility contract.",
+  "eyebrow": "Buying guide",
+  "h1": "What does “50 prompts” buy in an AI visibility tool?",
+  "lede": "Suppose your recruitment firm cares about 11 kinds of hire. You want to know which firms AI assistants recommend for each one. A tracking plan offers 50 prompts. Is that enough? You can fit four versions of each hiring question into 44 slots. Whether the plan will answer your brief depends on which assistants run those questions, when they run them and what you can inspect afterwards.",
+  "facts": [
+    [
+      "Best for",
+      "Research buyers"
+    ],
+    [
+      "Worked example",
+      "44 questions"
+    ]
+  ],
+  "body": "<h2>Read the units on the quote</h2>\n<p>Consider a real offer. On 3 December 2026, Peec AI listed 50 prompts, three active models and daily tracking for its Starter plan. Its comparison table showed 4,500 monthly AI answers. The arithmetic is 50 questions × 3 models × 30 days. If you use every slot, you can follow the same 50 questions over time. The remaining 4,450 answers come from asking those questions again across models and days. <a href=\"https://peec.ai/pricing\">Peec AI pricing.</a></p>\n<p>That schedule suits a team asking, “Did the shortlist for our priority service change this month?” A team deciding which service page to rewrite this Friday has a different need. It may want to test more ways buyers describe the work, compare an additional assistant, or inspect the answers before the first week is out.</p>\n<h2>Work backwards from the decision</h2>\n<p>In our anonymised UK recruitment study, each of 11 hiring situations had four phrasings. We ran all 44 questions through four assistants twice, giving us 352 recorded answers. In the write-up updated 15 November 2026, the firm appeared as a recommendation in 27 of 32 answers for a small UK team hiring a senior specialist. For a US employer hiring a US director, the count was 4 of 32. Those figures describe the answers we collected for one firm. They do not estimate how often employers make either hire. <a href=\"/resources/ai-visibility-for-recruitment-firms/\">Read the recruitment case.</a></p>\n<p>Now put that brief beside the 50-prompt plan. The wording fits, with six slots to spare. Three active models leave a fourth assistant uncovered. Daily observations can tell you how answers change across days. If you want two runs under the same conditions on the same day, the published allowance alone won’t tell you whether you can do that. This is the point to ask for a revised quote.</p>\n<h2>Give each supplier the same question</h2>\n<p>“Please quote for 44 specified questions across four named assistants, with two runs per question on the agreed test date. We need the answer text, assistant, timestamp and any source links shown for each completed run. What is the total fee, which parts require an add-on, and what happens if an assistant returns no answer?”</p>\n<p>Ask to see one export row before signing. An answer that recommends a competitor belongs in the comparison. A failed run has no recommendation to score. If both appear as a blank in the export, your team can’t reconstruct the result later.</p>\n<p>Use the response to make the purchase decision. If the team needs an alert when a familiar shortlist moves, price a month of tracking the same questions. If it needs evidence for a one-off decision, price the complete set of runs and the time someone will spend reading them. For the broader trade-offs between a subscription and a fixed-scope study, see <a href=\"/resources/aeo-geo-pricing-packages/\">our AEO and GEO pricing guide</a>.</p>\n<h2>What the missing model costs you</h2>\n<p>At 44 questions and two passes, each assistant contributes 88 answers. With three assistants, the same design gives 264 answers. That leaves 88 observations missing, all from one assistant. Running the other three an extra day can drive the headline answer count above 352, but it cannot tell you what the fourth assistant recommended. If your customers only use the three you can monitor, narrow the brief explicitly. If the fourth matters, price that coverage before comparing totals.</p>\n<h2>Next step</h2>\n<p>Send the same one-paragraph brief to the two providers on your shortlist. Compare the total for the coverage you need, with any missing assistant, repeat run or export marked beside the price.</p>",
+  "faq": []
+}

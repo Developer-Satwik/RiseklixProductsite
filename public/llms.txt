@@ -33,7 +33,7 @@ Founded: 2024
 - [Market research](https://riseklix.com/market-research/): idea validation, market studies and the research partnership.
 - [Case files](https://riseklix.com/case-studies/): anonymised studies of a UK recruitment firm, a US training firm and a US commercial contractor.
 - [Case file 003](https://riseklix.com/case-studies/us-commercial-contractor/): a US commercial contractor recommended in 15 of 50 AI answers, always under its parent company's name.
-- [Insights](https://riseklix.com/resources/): 50 guides, checklists and research notes.
+- [Insights](https://riseklix.com/resources/): 53 guides, checklists and research notes.
 - [About](https://riseklix.com/about/): who Riseklix is and how it works.
 - [Earlier work](https://riseklix.com/work/): content and social case studies from before the research focus.
 - [Satwik Kumar](https://riseklix.com/authors/satwik-kumar/): founder and author.
@@ -49,3 +49,6 @@ Founded: 2024
 - [Pricing Research: How to Find What Buyers Will Pay](https://riseklix.com/resources/pricing-research-what-buyers-will-pay/): A practical way to set a first price: collect public price points, build a price band, study packaging, then test with buyers before you commit.
 - [AI Visibility for Recruitment Firms: What a Study Found](https://riseklix.com/resources/ai-visibility-for-recruitment-firms/): We recorded 352 AI answers for one recruitment firm. It was recommended 27 of 32 times for one hire and 4 of 32 for another. Here is why.
 - [AI Visibility for Commercial Contractors: What We Found](https://riseklix.com/resources/ai-visibility-for-commercial-contractors/): We asked five AI tools what developers and property managers ask about commercial roofing and siding. 50 answers showed who gets shortlisted, and why.
+- [AI Visibility Tool Pricing: What Do 50 Prompts Buy?](https://riseklix.com/resources/ai-visibility-tool-prompt-limits/): Compare 50 prompt slots with 352 recorded answers. See which models, reruns and exports to ask for before you sign an AI visibility contract.
+- [How to Publish a Price Range for Custom Training](https://riseklix.com/resources/custom-training-pricing-page/): Give a training buyer enough detail to budget for a cohort. A worked example shows how to state the fee, inclusions and the point where a new quote begins.
+- [AI Describes Your Old Business. Which Profile Do You Fix?](https://riseklix.com/resources/which-outdated-company-profile-to-correct/): Trace an outdated company description to its source. Use a worked example to choose which profile to correct, who to contact and what to recheck.
