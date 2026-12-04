@@ -16,7 +16,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5DK62PBM12');gtag('config','GT-M6X3PSCS');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
 <script>(function(){var os=false,st=null,m="full";try{os=window.matchMedia("(prefers-reduced-motion: reduce)").matches;}catch(e){}try{st=window.localStorage.getItem("rk-motion");}catch(e){}m=st||(os?"gentle":"full");window.__rkMotion=m;window.__rkOs=os;window.__rkStored=!!st;document.documentElement.classList.add("motion-"+m);if(m==="full"){var seen=null;try{seen=window.sessionStorage.getItem("rk-intro");}catch(e){}if(!seen)document.documentElement.classList.add("intro-on");}})();</script>
-<link rel="stylesheet" href="/assets/board.css?v=ebed4840">
+<link rel="stylesheet" href="/assets/board.css?v=97095625">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ContactPage", "name": "Contact Riseklix", "url": "https://riseklix.com/contact/", "about": {"@id": "https://riseklix.com/#org"}}, {"@type": "Organization", "@id": "https://riseklix.com/#org", "name": "Riseklix", "alternateName": "Riseklix Media", "url": "https://riseklix.com/", "logo": "https://riseklix.com/assets/riseklix-logo.png", "email": "contact@riseklix.com", "foundingDate": "2024", "description": "Research firm for service businesses: AI discovery studies, market research and idea validation.", "founder": {"@type": "Person", "name": "Satwik Kumar", "url": "https://riseklix.com/authors/satwik-kumar/"}, "address": {"@type": "PostalAddress", "addressLocality": "New Delhi", "addressCountry": "IN"}, "areaServed": ["United Kingdom", "United States", "Europe", "Australia"], "sameAs": ["https://www.linkedin.com/company/105969428/"], "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": "contact@riseklix.com", "availableLanguage": "English"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://riseklix.com/"}, {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://riseklix.com/contact/"}]}]}</script>
 </head>
 <body>
@@ -65,23 +65,26 @@
       <div>
         <p class="eyebrow" style="color:var(--frost)">Intake</p>
         <h1 class="display" id="h-intake" style="margin-top:14px">Open your case.</h1>
-        <p class="lede">Tell us who your buyers are. We reply by email within one working day with the scope and the price. No call needed unless you want one.</p>
+        <p class="lede">Send your website or a one-line idea. We reply by email within one working day with a fixed scope and price. No call needed.</p>
         <p class="direct">Prefer email? <a href="mailto:contact@riseklix.com">contact@riseklix.com</a></p>
       </div>
       <form class="card" id="intake-form" name="case-intake" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
         <input type="hidden" name="form-name" value="case-intake"><input type="hidden" name="page" id="f-page" value=""><input type="hidden" name="referrer" id="f-ref" value="">
         <p class="vh" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <div class="cardhead"><span>Case intake</span><span>Riseklix</span></div>
-        <div class="field"><label for="f-need">What do you need?</label><select id="f-need" name="need"><option value="ai">AI discovery study</option><option value="mr">Market research or idea validation</option><option value="partner">Long-term research partnership</option><option value="both">More than one of these</option><option value="unsure">Not sure yet</option></select></div>
         <div class="field"><label for="f-site">Your website, or the idea in one line</label><input id="f-site" name="site" type="text" placeholder="https:// or a one-line idea" required></div>
         <div class="field"><label for="f-mail">Work email</label><input id="f-mail" name="email" type="email" placeholder="you@company.com" autocomplete="email" required></div>
-        <div class="field"><label for="f-buyers">Who do you sell to?</label><input id="f-buyers" name="buyers" type="text" placeholder="e.g. US finance teams hiring payroll leaders"></div>
-        <div class="row2">
-          <div class="field"><label for="f-comps">Two competitors</label><input id="f-comps" name="comps" type="text" placeholder="Names or websites"></div>
-          <div class="field"><label for="f-market">Main market</label><select id="f-market" name="market"><option>United Kingdom</option><option>United States</option><option>Europe</option><option>Australia</option><option>Several</option></select></div>
-        </div>
-        <div class="field"><label for="f-notes">Anything else</label><textarea id="f-notes" name="notes" placeholder="What you'd most like to know"></textarea></div>
-        <button class="btn btn-ink" type="submit" id="f-submit">Open your case <span class="arr" aria-hidden="true">&rarr;</span></button>
+        <details class="intake-options">
+          <summary>Add details <span>(optional)</span></summary>
+          <div class="field"><label for="f-need">What do you need?</label><select id="f-need" name="need"><option value="">Select if known</option><option value="ai">AI discovery study</option><option value="mr">Market research or idea validation</option><option value="partner">Long-term research partnership</option><option value="both">More than one of these</option><option value="unsure">Not sure yet</option></select></div>
+          <div class="field"><label for="f-buyers">Who do you sell to?</label><input id="f-buyers" name="buyers" type="text" placeholder="e.g. US finance teams hiring payroll leaders"></div>
+          <div class="row2">
+            <div class="field"><label for="f-comps">Two competitors</label><input id="f-comps" name="comps" type="text" placeholder="Names or websites"></div>
+            <div class="field"><label for="f-market">Main market</label><select id="f-market" name="market"><option value="">Select if known</option><option>United Kingdom</option><option>United States</option><option>Europe</option><option>Australia</option><option>Several</option></select></div>
+          </div>
+          <div class="field"><label for="f-notes">Anything else</label><textarea id="f-notes" name="notes" placeholder="What you'd most like to know"></textarea></div>
+        </details>
+        <button class="btn btn-ink" type="submit" id="f-submit">Request a quote <span class="arr" aria-hidden="true">&rarr;</span></button>
         <p class="formnote">Studies are paid upfront once you approve the scope.</p>
         <p class="status" id="f-status" role="status"></p>
         <span class="stamp big" aria-hidden="true">RECEIVED</span>
@@ -134,6 +137,6 @@
 </div>
 <div id="wipe" aria-hidden="true"></div>
 
-<script src="/assets/board.js?v=66bfa1e4"></script>
+<script src="/assets/board.js?v=ac151646"></script>
 </body>
 </html>

@@ -747,7 +747,7 @@ a.folder:hover{border-color:rgba(9,9,11,.28)}
 .machine .tabs{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
 .machine .tabs::-webkit-scrollbar{display:none}
 .tab{flex:1 0 auto;padding:14px 12px;white-space:nowrap}
-@media (min-width:981px){.diets{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2vw,28px)}.diet .big{font-size:clamp(60px,6.4vw,108px)}}
+@media (min-width:981px){.diets{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px)}.diet .big{font-size:clamp(60px,6.4vw,108px)}}
 .diet-alt .big{color:transparent;-webkit-text-stroke:1.5px #71717A;letter-spacing:.02em}
 .diet .big small{font-size:.44em;letter-spacing:0;margin-left:.05em}
 .diet-alt .cap{color:var(--slate)}
@@ -790,3 +790,27 @@ main .wrap{position:relative;z-index:2}
 #intro.go .intro-mark{opacity:1;transform:translate(-50%,-50%) scale(1)}
 #intro .ring path{stroke:url(#rk-ribbon);stroke-width:3}
 #intro .intro-word{top:calc(42% + min(16vh,120px) + 46px)}
+.hero-case{font-size:clamp(14px,1.3vw,17px);line-height:1.45;color:var(--frost-soft);margin-top:16px;max-width:52ch}
+.hero-terms{font-size:14px;line-height:1.45;color:var(--frost-soft);margin-top:10px;max-width:52ch}
+.hero-case strong,.hero-terms strong{color:var(--frost)}
+.hero-case + .btns{margin-top:18px}
+.separate-metric{margin-top:24px;padding:14px 16px;border:1px solid var(--line-l);color:var(--slate);font-size:14px;line-height:1.45}
+.separate-metric p{margin:0}
+.separate-metric strong{color:var(--ink)}
+.separate-metric a,.readfig figcaption a{text-underline-offset:3px}
+.intake-options{border-top:1px solid var(--line-l);margin-bottom:18px}
+.intake-options summary{cursor:pointer;padding:10px 0;color:var(--ink)}
+.intake-options summary span{color:var(--slate);font-size:.86em}
+.intake-options summary:focus-visible{outline:2px solid var(--indigo);outline-offset:3px}
+.intake-options[open] summary{margin-bottom:10px}
+@media (max-width:480px){
+  .hero{padding-top:104px}
+  .hero h1{font-size:clamp(42px,11.6vw,56px)}
+  .hero .why-line{font-size:clamp(33px,9vw,44px)}
+  .hero .lede{margin-top:18px;font-size:16px}
+  .hero-case{margin-top:12px}
+}
+@media (min-width:981px){
+  .hero h1{font-size:clamp(58px,5.5vw,96px)}
+  .hero .why-line{font-size:clamp(46px,4.6vw,72px)}
+}

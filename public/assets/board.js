@@ -430,12 +430,21 @@ if (intakeForm) intakeForm.addEventListener("submit", function(e){
       if (!r.ok) throw new Error("status " + r.status);
       card.classList.add("sent");
       st.textContent = "Received. You'll get the scope and the price by email within one working day.";
-      try { if (window.gtag) window.gtag("event", "generate_lead", { form: "case-intake", need: $("#f-need").value }); } catch (err) {}
+      try {
+        // GA4's Landing page dimension supplies session acquisition. Only send the
+        // known form page here, never field values outside the fixed need options.
+        var trackedNeed = $("#f-need").value;
+        if (window.gtag) window.gtag("event", "generate_lead", {
+          form: "case-intake",
+          need: /^(ai|mr|partner|both|unsure)$/.test(trackedNeed) ? trackedNeed : "not_specified",
+          inquiry_page: PAGE === "contact" ? "/contact/" : "/"
+        });
+      } catch (err) {}
     })
     .catch(function(){
       btn.disabled = false;
       var f = new FormData(card), need = $("#f-need"), lines = [];
-      if (need && need.selectedOptions[0]) lines.push("What I need: " + need.selectedOptions[0].textContent);
+      if (need && need.value && need.selectedOptions[0]) lines.push("What I need: " + need.selectedOptions[0].textContent);
       [["site", "Website or idea"], ["email", "Reply to"], ["buyers", "Who I sell to"], ["comps", "Competitors"], ["market", "Main market"], ["notes", "Notes"]].forEach(function(row){
         var v = String(f.get(row[0]) || "").trim(); if (v) lines.push(row[1] + ": " + v);
       });
