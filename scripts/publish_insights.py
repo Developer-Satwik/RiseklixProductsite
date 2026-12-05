@@ -162,6 +162,15 @@ def render(a, template, known, fallback_cards):
         "audit": ("Want an independent check before making changes?", "/ai-discovery-study/", "See the AI Discovery Study"),
     }
     label,link,button=next_steps.get(a["topic"],next_steps["measure"])
+    if "cta" in a:
+        custom = a["cta"]
+        if not isinstance(custom, list) or len(custom) != 3 or not all(isinstance(x, str) and x.strip() for x in custom):
+            raise ValueError("CTA requires a heading, a local route, and a button label")
+        label, link, button = custom
+        route = urlsplit(link)
+        if not link.startswith("/") or link.startswith("//") or route.query or route.fragment or not (PUBLIC / route.path.lstrip("/") / "index.html").is_file() or ".." in route.path.split("/"):
+            raise ValueError(f"Missing or invalid CTA route: {link}")
+    label,link,button=esc(label),esc(link),esc(button)
     inner=f'''
 <header class="a-hero"><div class="wrap">{trail}
 <p class="eyebrow">{esc(a["eyebrow"])}</p>
