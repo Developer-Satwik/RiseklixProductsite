@@ -36,7 +36,7 @@ class Body(HTMLParser):
     allowed = {
         "p", "h2", "h3", "a", "strong", "b", "em", "i", "ul", "ol", "li",
         "table", "caption", "thead", "tbody", "tr", "th", "td", "blockquote",
-        "pre", "code", "span", "div", "dl", "dt", "dd", "br", "sup", "small"
+        "pre", "code", "span", "div", "dl", "dt", "dd", "br", "wbr", "sup", "small"
     }
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -55,11 +55,11 @@ class Body(HTMLParser):
                 self.links.append(value)
             elif key not in {"scope", "colspan", "rowspan", "class", "rel", "title", "id"}:
                 raise ValueError(f"Unexpected attribute: {tag}/{key}")
-        if tag != "br":
+        if tag not in {"br", "wbr"}:
             self.stack.append(tag)
     def handle_startendtag(self, tag, attrs):
         self.handle_starttag(tag, attrs)
-        if tag != "br":
+        if tag not in {"br", "wbr"}:
             self.handle_endtag(tag)
     def handle_endtag(self, tag):
         if not self.stack or self.stack.pop() != tag:
